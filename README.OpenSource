@@ -1,7 +1,31 @@
 [
     {
-        "Name": "chromium_third_party_mockito",                   # 上游开源软件名全称
-        "License":"Khronos License","GPL-2.0-with-bison-exception","GPL-3.0+","Khronos Group License"          # 上游开源软件中包含的许可证信息
+        "Name": "mockito",                   # 上游开源软件名全称
+        "License":"Khronos License"          # 上游开源软件中包含的许可证信息
+        "License File":"LICENSE"       # 许可证所在文件路径
+        "Version Number": "04a2a289a4222f80ad20717c25144981210d2eac",
+        "Upstream URL": "https://chromium.googlesource.com/external/mockito/mockito.git@04a2a289a4222f80ad20717c25144981210d2eac",   # 上游软件包发布地址
+        "Description": "第三方软件mockito"           # 开源软件功能描述
+    },
+    {
+        "Name": "mockito",                   # 上游开源软件名全称
+        "License":"GPL-2.0-with-bison-exception"          # 上游开源软件中包含的许可证信息
+        "License File":"LICENSE"       # 许可证所在文件路径
+        "Version Number": "04a2a289a4222f80ad20717c25144981210d2eac",
+        "Upstream URL": "https://chromium.googlesource.com/external/mockito/mockito.git@04a2a289a4222f80ad20717c25144981210d2eac",   # 上游软件包发布地址
+        "Description": "第三方软件mockito"           # 开源软件功能描述
+    },
+    {
+        "Name": "mockito",                   # 上游开源软件名全称
+        "License":"GPL-3.0+"          # 上游开源软件中包含的许可证信息
+        "License File":"LICENSE"       # 许可证所在文件路径
+        "Version Number": "04a2a289a4222f80ad20717c25144981210d2eac",
+        "Upstream URL": "https://chromium.googlesource.com/external/mockito/mockito.git@04a2a289a4222f80ad20717c25144981210d2eac",   # 上游软件包发布地址
+        "Description": "第三方软件mockito"           # 开源软件功能描述
+    },
+    {
+        "Name": "mockito",                   # 上游开源软件名全称
+        "License":"Khronos Group License"          # 上游开源软件中包含的许可证信息
         "License File":"LICENSE"       # 许可证所在文件路径
         "Version Number": "04a2a289a4222f80ad20717c25144981210d2eac",
         "Upstream URL": "https://chromium.googlesource.com/external/mockito/mockito.git@04a2a289a4222f80ad20717c25144981210d2eac",   # 上游软件包发布地址
