@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "mockito",
+        "License":"MIT",
+        "License File":"LICENSE",
+        "Version Number": "04a2a289a4222f80ad20717c25144981210d2eac",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/mockito/mockito.git@04a2a289a4222f80ad20717c25144981210d2eac",
+        "Description": "第三方软件mockito，一个强大的用于 Java 开发的模拟测试框架, 通过 Mockito 我们可以创建和配置 Mock 对象, 进而简化有外部依赖的类的测试"
+    }
+]
